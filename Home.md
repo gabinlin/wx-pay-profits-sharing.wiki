@@ -1,2 +1,2 @@
 * # 常见问题
-+ 待更新
+* [补差失败](https://github.com/gabinlin/wx-pay-profits-sharing/wiki/%E8%A1%A5%E5%B7%AE%E5%A4%B1%E8%B4%A5%EF%BC%9A%E8%AF%B7%E5%85%88%E7%A1%AE%E8%AE%A4%E8%B4%A6%E6%88%B7%E4%BD%99%E9%A2%9D%E6%98%AF%E5%90%A6%E8%B6%B3%E5%A4%9F%EF%BC%8C%E7%84%B6%E5%90%8E%E4%B8%8D%E8%A6%81%E6%9B%B4%E6%8D%A2%E5%8D%95%E5%8F%B7%E9%87%8D%E8%AF%95)
